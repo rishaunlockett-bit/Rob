@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/05634D7C-5354-4372-A53D-B40233BD8C99.PNG" type="image/x-icon">
+    <title>SOLE BY ROB | Sneaker & Clothing Marketplace</title>
+
+</head>
+
+
+<body>
+
+
+<!-- ==========================================
+     NAVIGATION
+========================================== -->
+
+<header id="header">
+
+    <a href="index.html" class="logo">
+        SOLE BY ROB
+    </a>
+
+    <nav>
+
+        <a href="#new">
+            New
+        </a>
+
+        <a href="#preowned">
+            Pre-Owned
+        </a>
+
+        <a href="#clothes">
+            Clothes
+        </a>
+
+        <a href="sell.html">
+            Sell
+        </a>
+
+        <button
+            class="cart-button"
+            onclick="openCart()"
+        >
+            CART (<span id="cartCount">0</span>)
+        </button>
+
+    </nav>
+
+</header>
+<main id="main-content">
+
+
+
+<!-- ==========================================
+     HERO
+========================================== -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="eyebrow">
+            THE NEW STANDARD IN SNEAKER CULTURE
+        </div>
+
+        <h1>
+            WEAR<br>
+            YOUR<br>
+            STORY.
+        </h1>
+
+        <p class="hero-description">
+            Rare sneakers. Everyday essentials.
+            Streetwear. Collector pieces.
+            Curated for people who understand
+            that style is more than what you wear.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a
+                href="#new"
+                class="hero-button"
+            >
+                Shop New
+            </a>
+
+            <a
+                href="sell.html"
+                class="hero-button dark"
+            >
+                Sell Your Kicks
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     MARQUEE
+========================================== -->
+
+<div class="marquee">
+
+    <div class="marquee-track">
+
+        <span>SNEAKER CULTURE</span>
+
+        <span>CURATED</span>
+
+        <span>BUY</span>
+
+        <span>SELL</span>
+
+        <span>TRADE</span>
+
+        <span>SNEAKER CULTURE</span>
+
+        <span>CURATED</span>
+
+        <span>BUY</span>
+
+        <span>SELL</span>
+
+        <span>TRADE</span>
+
+    </div>
+
+</div>
+
+
+
+<!-- ==========================================
+     NEW
+========================================== -->
+
+<section class="shop-discovery" id="shop-filters" aria-labelledby="shop-title">
+<p class="info-label">FIND YOUR NEXT PAIR</p><h2 id="shop-title">SHOP BY BRAND.</h2>
+<div class="brand-line" aria-label="Filter by brand"><button type="button" data-brand="" aria-pressed="true">ALL</button><button type="button" data-brand="Jordan" aria-pressed="false">JORDAN</button><button type="button" data-brand="Nike" aria-pressed="false">NIKE</button><button type="button" data-brand="Adidas" aria-pressed="false">ADIDAS</button><button type="button" data-brand="Abominable" aria-pressed="false">ABOMINABLE</button></div>
+<div class="shop-controls"><label>Brand<select id="filterBrand"><option value="">All brands</option><option>Jordan</option><option>Nike</option><option>Adidas</option><option>Abominable</option></select></label><label>Size<select id="filterSize"><option value="">All sizes</option><option value="unknown">Size not listed</option></select></label><label>Price<select id="filterPrice"><option value="">Any price</option><option value="150">Under $150</option><option value="200">Under $200</option><option value="over200">$200 and up</option></select></label><label>Condition<select id="filterCondition"><option value="">Any condition</option><option>Brand New</option><option>Pre-Owned</option></select></label><button type="button" id="resetFilters">RESET</button></div><p id="filterStatus" role="status"></p><p class="inventory-note">Sizes are shown when confirmed by the seller.</p></section>
+<section
+    class="section"
+    id="new"
+>
+
+    <div class="section-header">
+
+        <div>
+
+            <div class="section-label">
+                01 / Fresh In
+            </div>
+
+            <h2 class="section-title">
+                NEW<br>
+                ARRIVALS
+            </h2>
+
+        </div>
+
+    </div>
+
+
+    <div
+        class="products"
+        id="newProducts"
+    ></div>
+
+</section>
+
+
+
+<!-- ==========================================
+     GIVEAWAY
+========================================== -->
+
+<section class="giveaway">
+
+    <div class="giveaway-content">
+
+        <div class="section-label">
+            RECENT GIVEAWAYS
+        </div>
+
+        <h2>
+            Giving<br>
+            Back.
+            
+        </h2>
+
+        <p class="giveaway-quote">
+            "A great pair of shoes doesn't just
+            complete the outfit — it becomes part
+            of the story."
+        </p>
+
+        <a
+            href="givingback.html"
+            class="giveaway-button"
+        >
+            Explore Giving Back
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     PRE-OWNED
+========================================== -->
+
+<section
+    class="section"
+    id="preowned"
+>
+
+    <div class="section-header">
+
+        <div>
+
+            <div class="section-label">
+                02 / Pre-Owned
+            </div>
+
+            <h2 class="section-title">
+                SECOND<br>
+                LIFE
+            </h2>
+
+        </div>
+
+    </div>
+
+
+    <div
+        class="products"
+        id="usedProducts"
+    ></div>
+
+</section>
+
+
+
+<!-- ==========================================
+     CLOTHES
+========================================== -->
+
+<section
+    class="section"
+    id="clothes"
+>
+
+    <div class="section-header">
+
+        <div>
+
+            <div class="section-label">
+                03 / Apparel
+            </div>
+
+            <h2 class="section-title">
+                CLOTHES
+            </h2>
+
+        </div>
+
+    </div>
+
+
+    <div
+        class="products"
+        id="clothesProducts"
+    ></div>
+
+</section>
+
+
+
+<!-- ==========================================
+     SELL
+========================================== -->
+
+<section
+    class="sell"
+    id="sell"
+>
+
+    <div class="sell-inner">
+
+        <div>
+
+            <div class="section-label">
+                WANT TO SELL?
+            </div>
+
+            <h2>
+                TURN<br>
+                KICKS<br>
+                INTO CASH.
+            </h2>
+
+            <p>
+                Have a pair sitting in the closet?
+                Submit your sneakers or clothing and
+                turn your collection into cash.
+            </p>
+
+            <a
+                href="sell.html"
+                class="sell-button"
+            >
+                Start Selling
+            </a>
+
+        </div>
+
+
+        <div class="sell-list">
+
+            <div class="sell-step">
+
+                <div class="sell-number">
+                    01
+                </div>
+
+                <div>
+
+                    <h3>
+                        Tell Us About Your Item
+                    </h3>
+
+                    <p>
+                        Brand, model, size and condition.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="sell-step">
+
+                <div class="sell-number">
+                    02
+                </div>
+
+                <div>
+
+                    <h3>
+                        We Review It
+                    </h3>
+
+                    <p>
+                        Submit photos and details for review.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="sell-step">
+
+                <div class="sell-number">
+                    03
+                </div>
+
+                <div>
+
+                    <h3>
+                        Get Paid
+                    </h3>
+
+                    <p>
+                        Once approved, we'll arrange the sale.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     FAQ
+========================================== -->
+
+<section class="behind-brand"><img src="images/05634D7C-5354-4372-A53D-B40233BD8C99.PNG" alt="Rob Resellin promotional artwork" loading="lazy"><div><p class="info-label">BEHIND THE BUSINESS</p><h2>THE PERSON.<br>THE <span>CULTURE.</span></h2><p>Get to know the brand behind the collection and explore its community.</p><a class="info-button" href="about.html">MEET ROB →</a> <a class="info-button secondary-link" href="givingback.html">GIVING BACK →</a></div></section>
+<section class="faq" id="faq">
+
+    <div class="faq-header">
+
+        <div class="section-label">
+            QUESTIONS
+        </div>
+
+        <h2 class="section-title">
+            FAQ
+        </h2>
+
+    </div>
+
+
+    <div class="faq-list">
+
+
+        <!-- FAQ 1 -->
+
+        <div class="faq-item">
+
+            <button
+                class="faq-question"
+                onclick="toggleFAQ(this)"
+            >
+
+                <span>
+                    Are your sneakers authentic?
+                </span>
+
+                <span class="faq-icon">
+                    +
+                </span>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Yes. Every sneaker sold through our
+                    marketplace is reviewed for authenticity
+                    before being listed or shipped.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- FAQ 2 -->
+
+        <div class="faq-item">
+
+            <button
+                class="faq-question"
+                onclick="toggleFAQ(this)"
+            >
+
+                <span>
+                    What is the difference between new and pre-owned?
+                </span>
+
+                <span class="faq-icon">
+                    +
+                </span>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    New items have not been worn. Pre-owned
+                    items have been previously worn and may
+                    show signs of use. The condition of each
+                    item will be described on its product listing.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- FAQ 3 -->
+
+        <div class="faq-item">
+
+            <button
+                class="faq-question"
+                onclick="toggleFAQ(this)"
+            >
+
+                <span>
+                    How do I buy a pair?
+                </span>
+
+                <span class="faq-icon">
+                    +
+                </span>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Browse the available products, select the
+                    item you want, add it to your cart and
+                    proceed to checkout.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- FAQ 4 -->
+
+        <div class="faq-item">
+
+            <button
+                class="faq-question"
+                onclick="toggleFAQ(this)"
+            >
+
+                <span>
+                    How do I sell my sneakers?
+                </span>
+
+                <span class="faq-icon">
+                    +
+                </span>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Click "Start Selling" and submit information
+                    about your item. We will review the submission
+                    and contact you with the next steps.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- FAQ 5 -->
+
+        <div class="faq-item">
+
+            <button
+                class="faq-question"
+                onclick="toggleFAQ(this)"
+            >
+
+                <span>
+                    What payment methods do you accept?
+                </span>
+
+                <span class="faq-icon">
+                    +
+                </span>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Payment options will be displayed during
+                    checkout. We will support secure online
+                    payment methods as the store is developed.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- FAQ 6 -->
+
+        <div class="faq-item">
+
+            <button
+                class="faq-question"
+                onclick="toggleFAQ(this)"
+            >
+
+                <span>
+                    Do you accept trades?
+                </span>
+
+                <span class="faq-icon">
+                    +
+                </span>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Trade availability depends on the item.
+                    Contact us with the sneakers you are
+                    interested in trading.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- FAQ 7 -->
+
+        <div class="faq-item">
+
+            <button
+                class="faq-question"
+                onclick="toggleFAQ(this)"
+            >
+
+                <span>
+                    How long does shipping take?
+                </span>
+
+                <span class="faq-icon">
+                    +
+                </span>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Shipping times depend on the item and
+                    destination. Specific shipping information
+                    will be provided during checkout.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- FAQ 8 -->
+
+        <div class="faq-item">
+
+            <button
+                class="faq-question"
+                onclick="toggleFAQ(this)"
+            >
+
+                <span>
+                    Can I return an item?
+                </span>
+
+                <span class="faq-icon">
+                    +
+                </span>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Our return policy will be provided with
+                    each product listing and during checkout.
+                    Please review the policy before purchasing.
+                </p>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+</main>
+<footer>
+
+    <div class="footer-top">
+
+        <div>
+
+            <div class="footer-logo">
+                SOLE BY ROB
+            </div>
+
+        </div>
+
+
+        <div>
+
+            <h4>
+                Shop
+            </h4>
+
+            <a href="#new">
+                New
+            </a>
+
+            <a href="#preowned">
+                Pre-Owned
+            </a>
+
+            <a href="#clothes">
+                Clothes
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h4>
+                Sell
+            </h4>
+
+            <a href="#sell">
+                Sell Sneakers
+            </a>
+
+            <a href="#sell">
+                How It Works
+            </a>
+
+            <a href="authenticity.html">
+                Authentication
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h4>
+                Help
+            </h4>
+
+            <a href="#faq">
+                FAQ
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+            <a href="contact.html">
+                Shipping inquiries
+            </a>
+
+        </div>
+
+    </div>
+
+
+<div class="info-footer-links"><a href="about.html">About Us</a><a href="givingback.html">Giving Back</a><a href="authenticity.html">Authenticity</a><a href="contact.html">Contact &amp; FAQ</a></div>
+    <div class="copyright">
+
+        © 2026 SOLE BY ROB — ALL RIGHTS RESERVED
+
+    </div>
+
+</footer>
+
+
+
+<!-- ==========================================
+     CART OVERLAY
+========================================== -->
+
+<div
+    class="cart-overlay"
+    id="cartOverlay"
+    onclick="closeCart()"
+></div>
+
+
+<div
+    class="cart"
+    id="cart"
+>
+
+    <div class="cart-header">
+
+        <h2>
+            Your Cart
+        </h2>
+
+        <button
+            class="close-cart"
+            onclick="closeCart()"
+        >
+            ×
+        </button>
+
+    </div>
+
+
+    <div id="cartItems">
+
+        <p class="muted-cart">
+            Your cart is empty.
+        </p>
+
+    </div>
+
+
+    <div class="cart-total">
+
+        <span>
+            TOTAL
+        </span>
+
+        <strong id="cartTotal">
+            $0.00
+        </strong>
+
+    </div>
+
+
+    <button
+        class="checkout"
+        onclick="checkout()"
+    >
+        Proceed To Payment
+    </button>
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
