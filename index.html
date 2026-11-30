@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/05634D7C-5354-4372-A53D-B40233BD8C99.PNG" type="image/x-icon">
     <title>SOLE BY ROB | Sneaker & Clothing Marketplace</title>
 
 </head>
@@ -19,7 +20,7 @@
 
 <header id="header">
 
-    <a href="#" class="logo">
+    <a href="index.html" class="logo">
         SOLE BY ROB
     </a>
 
@@ -37,7 +38,7 @@
             Clothes
         </a>
 
-        <a href="#sell">
+        <a href="sell.html">
             Sell
         </a>
 
@@ -51,6 +52,7 @@
     </nav>
 
 </header>
+<main id="main-content">
 
 
 
@@ -89,7 +91,7 @@
             </a>
 
             <a
-                href="#sell"
+                href="sell.html"
                 class="hero-button dark"
             >
                 Sell Your Kicks
@@ -111,7 +113,7 @@
 
     <div class="marquee-track">
 
-        <span>AUTHENTICATED</span>
+        <span>SNEAKER CULTURE</span>
 
         <span>CURATED</span>
 
@@ -121,7 +123,7 @@
 
         <span>TRADE</span>
 
-        <span>AUTHENTICATED</span>
+        <span>SNEAKER CULTURE</span>
 
         <span>CURATED</span>
 
@@ -141,6 +143,10 @@
      NEW
 ========================================== -->
 
+<section class="shop-discovery" id="shop-filters" aria-labelledby="shop-title">
+<p class="info-label">FIND YOUR NEXT PAIR</p><h2 id="shop-title">SHOP BY BRAND.</h2>
+<div class="brand-line" aria-label="Filter by brand"><button type="button" data-brand="" aria-pressed="true">ALL</button><button type="button" data-brand="Jordan" aria-pressed="false">JORDAN</button><button type="button" data-brand="Nike" aria-pressed="false">NIKE</button><button type="button" data-brand="Adidas" aria-pressed="false">ADIDAS</button><button type="button" data-brand="Abominable" aria-pressed="false">ABOMINABLE</button></div>
+<div class="shop-controls"><label>Brand<select id="filterBrand"><option value="">All brands</option><option>Jordan</option><option>Nike</option><option>Adidas</option><option>Abominable</option></select></label><label>Size<select id="filterSize"><option value="">All sizes</option><option value="unknown">Size not listed</option></select></label><label>Price<select id="filterPrice"><option value="">Any price</option><option value="150">Under $150</option><option value="200">Under $200</option><option value="over200">$200 and up</option></select></label><label>Condition<select id="filterCondition"><option value="">Any condition</option><option>Brand New</option><option>Pre-Owned</option></select></label><button type="button" id="resetFilters">RESET</button></div><p id="filterStatus" role="status"></p><p class="inventory-note">Sizes are shown when confirmed by the seller.</p></section>
 <section
     class="section"
     id="new"
@@ -187,7 +193,7 @@
 
         <h2>
             Giving<br>
-            Back.<br>
+            Back.
             
         </h2>
 
@@ -198,11 +204,10 @@
         </p>
 
         <a
-            href="#"
+            href="givingback.html"
             class="giveaway-button"
-            onclick="giveawayAlert(); return false;"
         >
-            Enter Giveaway
+            Explore Giving Back
         </a>
 
     </div>
@@ -312,9 +317,8 @@
             </p>
 
             <a
-                href="#"
+                href="sell.html"
                 class="sell-button"
-                onclick="sellAlert(); return false;"
             >
                 Start Selling
             </a>
@@ -398,7 +402,8 @@
      FAQ
 ========================================== -->
 
-<section class="faq">
+<section class="behind-brand"><img src="images/05634D7C-5354-4372-A53D-B40233BD8C99.PNG" alt="Rob Resellin promotional artwork" loading="lazy"><div><p class="info-label">BEHIND THE BUSINESS</p><h2>THE PERSON.<br>THE <span>CULTURE.</span></h2><p>Get to know the brand behind the collection and explore its community.</p><a class="info-button" href="about.html">MEET ROB →</a> <a class="info-button secondary-link" href="givingback.html">GIVING BACK →</a></div></section>
+<section class="faq" id="faq">
 
     <div class="faq-header">
 
@@ -683,6 +688,7 @@
      FOOTER
 ========================================== -->
 
+</main>
 <footer>
 
     <div class="footer-top">
@@ -731,7 +737,7 @@
                 How It Works
             </a>
 
-            <a href="#sell">
+            <a href="authenticity.html">
                 Authentication
             </a>
 
@@ -748,12 +754,12 @@
                 FAQ
             </a>
 
-            <a href="#">
+            <a href="contact.html">
                 Contact
             </a>
 
-            <a href="#">
-                Shipping
+            <a href="contact.html">
+                Shipping inquiries
             </a>
 
         </div>
@@ -761,6 +767,7 @@
     </div>
 
 
+<div class="info-footer-links"><a href="about.html">About Us</a><a href="givingback.html">Giving Back</a><a href="authenticity.html">Authenticity</a><a href="contact.html">Contact &amp; FAQ</a></div>
     <div class="copyright">
 
         © 2026 SOLE BY ROB — ALL RIGHTS RESERVED
@@ -805,7 +812,7 @@
 
     <div id="cartItems">
 
-        <p style="color:#666;">
+        <p class="muted-cart">
             Your cart is empty.
         </p>
 
@@ -836,724 +843,7 @@
 
 
 
-<script>
-
-
-    /* ==========================================
-       PRODUCT DATABASE
-
-       EDIT YOUR PRODUCTS HERE
-    ========================================== */
-
-
-    const products = [
-
-
-        /* ========================================
-           NEW SHOES
-        ======================================== */
-
-        {
-            id: 1,
-
-            name:
-            "Jordan 8 Retro Aqua",
-
-            brand:
-            "Jordan",
-
-            price:
-            200,
-
-            condition:
-            "Brand New",
-
-            category:
-            "new",
-
-            image:
-            "IMG_2085.heic"
-        },
-
-
-        {
-            id: 2,
-
-            name:
-            "Jordan Retro 5 White Metallic",
-
-            brand:
-            "Jordan",
-
-            price:
-            160,
-
-            condition:
-            "Brand New",
-
-            category:
-            "new",
-
-            image:
-            "images/jordan4.jpg"
-        },
-
-
-        /* ========================================
-           PRE-OWNED
-        ======================================== */
-
-
-        {
-            id: 5,
-
-            name:
-            "Jordan 3 Retro",
-
-            brand:
-            "Jordan",
-
-            price:
-            199,
-
-            condition:
-            "Pre-Owned",
-
-            category:
-            "preowned",
-
-            image:
-            "images/jordan3-used.jpg"
-        },
-
-
-        {
-            id: 6,
-
-            name:
-            "Nike Air Force 1",
-
-            brand:
-            "Nike",
-
-            price:
-            90,
-
-            condition:
-            "Pre-Owned",
-
-            category:
-            "preowned",
-
-            image:
-            "images/airforce-used.jpg"
-        },
-
-
-        {
-            id: 7,
-
-            name:
-            "Yeezy 350",
-
-            brand:
-            "Adidas",
-
-            price:
-            180,
-
-            condition:
-            "Pre-Owned",
-
-            category:
-            "preowned",
-
-            image:
-            "images/yeezy-used.jpg"
-        },
-
-
-        {
-            id: 8,
-
-            name:
-            "Jordan 1 Retro",
-
-            brand:
-            "Jordan",
-
-            price:
-            225,
-
-            condition:
-            "Pre-Owned",
-
-            category:
-            "preowned",
-
-            image:
-            "images/jordan1-used.jpg"
-        },
-
-
-        /* ========================================
-           CLOTHES
-        ======================================== */
-
-
-        {
-            id: 9,
-
-            name:
-            "Classic Logo Hoodie",
-
-            brand:
-            "SOLE",
-
-            price:
-            65,
-
-            condition:
-            "Brand New",
-
-            category:
-            "clothes",
-
-            image:
-            "images/hoodie.jpg"
-        },
-
-
-        {
-            id: 10,
-
-            name:
-            "Essential T-Shirt",
-
-            brand:
-            "SOLE",
-
-            price:
-            35,
-
-            condition:
-            "Brand New",
-
-            category:
-            "clothes",
-
-            image:
-            "images/tshirt.jpg"
-        },
-
-
-        {
-            id: 11,
-
-            name:
-            "Premium Sweatpants",
-
-            brand:
-            "SOLE",
-
-            price:
-            70,
-
-            condition:
-            "Brand New",
-
-            category:
-            "clothes",
-
-            image:
-            "images/sweatpants.jpg"
-        },
-
-
-        {
-            id: 12,
-
-            name:
-            "Signature Hat",
-
-            brand:
-            "SOLE",
-
-            price:
-            30,
-
-            condition:
-            "Brand New",
-
-            category:
-            "clothes",
-
-            image:
-            "images/hat.jpg"
-        }
-
-
-    ];
-
-
-
-    /* ==========================================
-       CART
-    ========================================== */
-
-
-    let cart =
-        JSON.parse(
-            localStorage.getItem("soleCart")
-        ) || [];
-
-
-    function saveCart() {
-
-        localStorage.setItem(
-            "soleCart",
-            JSON.stringify(cart)
-        );
-
-    }
-
-
-    function addToCart(id) {
-
-        const product =
-            products.find(
-                item => item.id === id
-            );
-
-
-        if (!product) return;
-
-
-        cart.push(product);
-
-
-        saveCart();
-
-        updateCart();
-
-        openCart();
-
-    }
-
-
-    function removeFromCart(index) {
-
-        cart.splice(index, 1);
-
-        saveCart();
-
-        updateCart();
-
-    }
-
-
-    function updateCart() {
-
-        document.getElementById(
-            "cartCount"
-        ).textContent =
-            cart.length;
-
-
-        const container =
-            document.getElementById(
-                "cartItems"
-            );
-
-
-        if (cart.length === 0) {
-
-            container.innerHTML =
-                `
-                <p style="color:#666;">
-                    Your cart is empty.
-                </p>
-                `;
-
-        } else {
-
-            container.innerHTML =
-
-                cart.map(
-                    (item, index) => `
-
-                    <div class="cart-item">
-
-                        <img
-                            src="${item.image}"
-                            alt="${item.name}"
-                        >
-
-                        <div
-                            class="cart-item-info"
-                        >
-
-                            <div
-                                class="cart-item-name"
-                            >
-                                ${item.name}
-                            </div>
-
-                            <div
-                                class="cart-item-price"
-                            >
-                                $${item.price.toFixed(2)}
-                            </div>
-
-                        </div>
-
-                        <button
-                            class="remove-item"
-                            onclick="removeFromCart(${index})"
-                        >
-                            ×
-                        </button>
-
-                    </div>
-
-                `
-                ).join("");
-
-        }
-
-
-        const total =
-            cart.reduce(
-                (sum, item) =>
-                sum + item.price,
-                0
-            );
-
-
-        document.getElementById(
-            "cartTotal"
-        ).textContent =
-            "$" + total.toFixed(2);
-
-    }
-
-
-
-    /* ==========================================
-       CART OPEN / CLOSE
-    ========================================== */
-
-
-    function openCart() {
-
-        document
-            .getElementById("cart")
-            .classList.add("active");
-
-
-        document
-            .getElementById("cartOverlay")
-            .classList.add("active");
-
-    }
-
-
-    function closeCart() {
-
-        document
-            .getElementById("cart")
-            .classList.remove("active");
-
-
-        document
-            .getElementById("cartOverlay")
-            .classList.remove("active");
-
-    }
-
-
-
-    /* ==========================================
-       PRODUCT DISPLAY
-    ========================================== */
-
-
-    function renderProducts(
-        containerId,
-        category
-    ) {
-
-
-        const container =
-            document.getElementById(
-                containerId
-            );
-
-
-        const filtered =
-            products.filter(
-                product =>
-                product.category === category
-            );
-
-
-        container.innerHTML =
-
-            filtered.map(
-                product => `
-
-                <article
-                    class="product"
-                >
-
-                    <div
-                        class="product-image"
-                    >
-
-                        <img
-                            src="${product.image}"
-                            alt="${product.name}"
-                        >
-
-                    </div>
-
-
-                    <div
-                        class="condition"
-                    >
-                        ${product.condition}
-                    </div>
-
-
-                    <button
-                        class="quick-add"
-                        onclick="addToCart(${product.id})"
-                    >
-                        ADD TO CART
-                    </button>
-
-
-                    <div
-                        class="product-info"
-                    >
-
-                        <div
-                            class="product-brand"
-                        >
-                            ${product.brand}
-                        </div>
-
-
-                        <div
-                            class="product-name"
-                        >
-                            ${product.name}
-                        </div>
-
-
-                        <div
-                            class="product-price"
-                        >
-                            $${product.price.toFixed(2)}
-                        </div>
-
-                    </div>
-
-                </article>
-
-            `
-            ).join("");
-
-    }
-
-
-
-    /* ==========================================
-       PAYMENT REDIRECT
-    ========================================== */
-
-
-    function checkout() {
-
-
-        if (cart.length === 0) {
-
-            alert(
-                "Your cart is empty."
-            );
-
-            return;
-
-        }
-
-
-        /*
-        ==================================================
-
-        CHANGE THIS URL TO YOUR PAYMENT PAGE.
-
-        EXAMPLE:
-
-        const paymentURL =
-        "https://buy.stripe.com/YOUR-LINK";
-
-        OR:
-
-        const paymentURL =
-        "https://paypal.me/YOURNAME";
-
-        ==================================================
-        */
-
-
-        const paymentURL =
-        "https://YOUR-PAYMENT-LINK-HERE.com";
-
-
-        window.location.href =
-            paymentURL;
-
-    }
-
-
-
-    /* ==========================================
-       GIVEAWAY
-    ========================================== */
-
-
-    function giveawayAlert() {
-
-        alert(
-            "Giveaway entry will be available soon!"
-        );
-
-    }
-
-
-
-    /* ==========================================
-       SELL
-    ========================================== */
-
-
-    function sellAlert() {
-
-        alert(
-            "SELL YOUR KICKS\n\n" +
-            "Your sneaker submission form " +
-            "will go here."
-        );
-
-    }
-
-
-
-    /* ==========================================
-       FAQ
-    ========================================== */
-
-
-    function toggleFAQ(button) {
-
-        const item =
-            button.parentElement;
-
-
-        const allItems =
-            document.querySelectorAll(
-                ".faq-item"
-            );
-
-
-        allItems.forEach(
-            otherItem => {
-
-                if (
-                    otherItem !== item
-                ) {
-
-                    otherItem.classList.remove(
-                        "active"
-                    );
-
-                }
-
-            }
-        );
-
-
-        item.classList.toggle(
-            "active"
-        );
-
-    }
-
-
-
-    /* ==========================================
-       HEADER SCROLL
-    ========================================== */
-
-
-    window.addEventListener(
-        "scroll",
-        () => {
-
-            const header =
-                document.getElementById(
-                    "header"
-                );
-
-
-            if (
-                window.scrollY > 80
-            ) {
-
-                header.classList.add(
-                    "scrolled"
-                );
-
-            } else {
-
-                header.classList.remove(
-                    "scrolled"
-                );
-
-            }
-
-        }
-    );
-
-
-
-    /* ==========================================
-       INITIALIZE
-    ========================================== */
-
-
-    renderProducts(
-        "newProducts",
-        "new"
-    );
-
-
-    renderProducts(
-        "usedProducts",
-        "preowned"
-    );
-
-
-    renderProducts(
-        "clothesProducts",
-        "clothes"
-    );
-
-
-    updateCart();
-
-
-</script>
+<script src="script.js"></script>
 
 
 </body>
